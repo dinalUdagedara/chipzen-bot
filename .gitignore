@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.so
+*.c
+build/
+*.tar.gz
+.pytest_cache/
+dist/

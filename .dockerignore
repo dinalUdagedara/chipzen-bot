@@ -1,0 +1,5 @@
+*
+!bot.py
+!zenbot/
+!requirements.txt
+zenbot/__pycache__
